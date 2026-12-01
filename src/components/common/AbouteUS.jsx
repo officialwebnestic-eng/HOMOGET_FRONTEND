@@ -291,6 +291,8 @@ const TeamCard = ({ member, isDark, onSelectMember }) => {
     15
   );
 
+
+
   return (
     <motion.article
       variants={cardVariant}
@@ -406,6 +408,7 @@ const AboutUs = () => {
 
   return (
     <main className={`min-h-screen ${isDark ? 'bg-slate-950 text-white' : 'bg-white text-slate-900'}`}>
+
 
       {/* ========== 1. HERO SECTION ========== */}
       <section className="relative min-h-screen flex items-center overflow-hidden">

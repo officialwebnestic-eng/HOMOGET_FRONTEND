@@ -54,19 +54,22 @@ export const AuthProvider = ({ children }) => {
     localStorage.setItem("user", JSON.stringify(userObj));
   }, []);
 
-  const logoutUser = async () => {
+
+  const clearLocalAuth = useCallback(() => {
+    setUser(null);
+    setIsAuthenticated(false);
+    localStorage.removeItem("user");
+    localStorage.removeItem("token");
+  }, []);
+const logoutUser = async () => {
     try {
-      const res = await http.post("/logoutuser", {}, { withCredentials: true });
-      if (res.data.success) {
-        setUser(null);
-        setIsAuthenticated(false);
-        localStorage.removeItem("user");
-         localStorage.removeItem("token");
-        addToast("Logged out successfully", "success");
-      }
+      await http.post("/logoutuser", {}, { withCredentials: true });
+      addToast("Logged out successfully", "success");
     } catch (err) {
       console.error("Logout error:", err);
-      addToast("Logout failed", "error");
+      addToast("Session expired. Logged out.", "info");
+    } finally {
+      clearLocalAuth();
     }
   };
 
@@ -157,7 +160,10 @@ export const AuthProvider = ({ children }) => {
       }
     };
     verifyUser();
-  }, []);
+  }, [clearLocalAuth]);
+
+
+
 
   const value = useMemo(
     () => ({
