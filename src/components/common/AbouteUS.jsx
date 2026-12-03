@@ -56,6 +56,16 @@ const limitWords = (text, maxWords = 50) => {
    ============================================================ */
 const TEAM_MEMBERS = [
   {
+    name: 'Prayag Rajyaguru',
+    role: ' Operating Officer',
+    image: pragyaRajyaguruChiefOperatingOfficer,
+    objectPosition: 'center 20%',
+    description:
+      'Strategic  Operating Officer overseeing daily operations, streamlining processes, and ensuring seamless execution across all departments. Drives operational excellence, cross-team coordination, and scalable systems that empower HomoGet\'s consultants to deliver exceptional client outcomes.',
+    achievements: ['Operations Strategy', 'Process Optimization', 'Team Enablement'],
+    location: 'Dubai, UAE',
+  },
+  {
     name: 'Husan Lal',
     role: 'Sales Director',
     image: husanLalSalesDirector,
@@ -65,16 +75,7 @@ const TEAM_MEMBERS = [
     achievements: ['Sales Leadership', 'Strategic Growth', 'Team Mentorship'],
     location: 'Dubai, UAE',
   },
-  {
-    name: 'Pragya Rajyaguru',
-    role: 'Chief Operating Officer',
-    image: pragyaRajyaguruChiefOperatingOfficer,
-    objectPosition: 'center 20%',
-    description:
-      'Strategic Chief Operating Officer overseeing daily operations, streamlining processes, and ensuring seamless execution across all departments. Drives operational excellence, cross-team coordination, and scalable systems that empower HomoGet\'s consultants to deliver exceptional client outcomes.',
-    achievements: ['Operations Strategy', 'Process Optimization', 'Team Enablement'],
-    location: 'Dubai, UAE',
-  },
+  
   {
     name: 'Balwinder Singh',
     role: 'Team Leader',
