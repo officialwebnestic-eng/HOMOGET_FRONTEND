@@ -57,7 +57,7 @@ const limitWords = (text, maxWords = 50) => {
 const TEAM_MEMBERS = [
   {
     name: 'Prayag Rajyaguru',
-    role: ' Operating Officer',
+    role: 'Chief Operating Officer',
     image: pragyaRajyaguruChiefOperatingOfficer,
     objectPosition: 'center 20%',
     description:
